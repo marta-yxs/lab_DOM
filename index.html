@@ -5,7 +5,13 @@
 </head>
 <body>
     <h4>1167675</h4>
+
     <button id="bt" onclick="
+        let articleNode = document.querySelector('article');
+        if (!articleNode) {
+            articleNode = document.createElement('article');
+            document.body.prepend(articleNode); 
+        }
     ">Выполнить задание</button>
 </body>
 </html>
