@@ -12,6 +12,12 @@
             articleNode = document.createElement('article');
             document.body.prepend(articleNode); 
         }
+
+        for (let index = 0; index < 1000; index++) {
+            const newDiv = document.createElement('div');
+            newDiv.id = 'i' + index;
+            articleNode.appendChild(newDiv);
+        }
     ">Выполнить задание</button>
 </body>
 </html>
