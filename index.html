@@ -12,7 +12,7 @@
             articleNode = document.createElement('article');
             document.body.prepend(articleNode); 
         }
-
+        articleNode.innerHTML = '';
         for (let index = 0; index < 1000; index++) {
             const newDiv = document.createElement('div');
             newDiv.id = 'i' + index;
